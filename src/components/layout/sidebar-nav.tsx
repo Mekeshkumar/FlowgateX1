@@ -63,8 +63,9 @@ export function SidebarNav() {
         <SidebarGroup>
           {mainNav.map((item) => (
             <SidebarMenuItem key={item.name}>
-              <Link href={item.href} legacyBehavior passHref>
+              <Link href={item.href} passHref>
                 <SidebarMenuButton
+                  as="a"
                   isActive={isActive(item.href)}
                   tooltip={item.name}
                 >
@@ -80,8 +81,9 @@ export function SidebarNav() {
           <SidebarGroupLabel>Admin</SidebarGroupLabel>
           {adminNav.map((item) => (
             <SidebarMenuItem key={item.name}>
-              <Link href={item.href} legacyBehavior passHref>
+              <Link href={item.href} passHref>
                 <SidebarMenuButton
+                  as="a"
                   isActive={isActive(item.href)}
                   tooltip={item.name}
                 >
